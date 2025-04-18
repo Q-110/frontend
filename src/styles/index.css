@@ -1,0 +1,146 @@
+/* 浅色主题 */
+:root {
+  /* Element Plus 变量 */
+  --el-color-primary: #409eff;
+  --el-menu-active-color: var(--el-color-primary);
+  --el-menu-text-color: #303133;
+  --el-menu-hover-text-color: var(--el-color-primary);
+  --el-menu-bg-color: #ffffff;
+  --el-menu-hover-bg-color: #ecf5ff;
+  --el-border-color: #dcdfe6;
+  --el-text-color-primary: #303133;
+  --el-bg-color: #ffffff;
+  --el-text-color-regular: #606266;
+  --el-fill-color-blank: #ffffff;
+  
+  /* 自定义变量 */
+  --chart-text-color: #303133;
+  --chart-legend-color: #303133;
+  --icon-color: #303133;
+  --logo-text-color: #303133;
+  
+  /* 菜单变量 */
+  --menu-bg-color: #ffffff;
+  --menu-text-color: #303133;
+  --menu-active-bg: #409eff;
+  --menu-active-text: #ffffff;
+  --menu-hover-bg: #ecf5ff;
+  --menu-hover-text: #409eff;
+}
+
+/* 深色主题 */
+html.dark {
+  /* Element Plus 深色主题变量 */
+  --el-color-primary: #409eff;
+  --el-menu-active-color: var(--el-color-primary);
+  --el-menu-text-color: #ffffff;
+  --el-menu-hover-text-color: var(--el-color-primary);
+  --el-menu-bg-color: #141414;
+  --el-menu-hover-bg-color: #1d1e1f;
+  --el-border-color: #4c4d4f;
+  --el-text-color-primary: #ffffff;
+  --el-bg-color: #141414;
+  --el-text-color-regular: #d0d0d0;
+  --el-fill-color-blank: #141414;
+  
+  /* 菜单相关变量 */
+  --el-menu-bg-color: #141414;
+  --el-menu-text-color: #ffffff;
+  --el-menu-hover-bg-color: #1d1e1f;
+  --el-menu-active-color: #409eff;
+  
+  /* 图表相关变量 */
+  --chart-text-color: #ffffff;
+  --chart-legend-color: #ffffff;
+  --icon-color: #ffffff;
+  --logo-text-color: #ffffff;
+  
+  /* 菜单变量 */
+  --menu-bg-color: #141414;
+  --menu-text-color: #ffffff;
+  --menu-active-bg: #409eff;
+  --menu-active-text: #ffffff;
+  --menu-hover-bg: #1d1e1f;
+  --menu-hover-text: #409eff;
+}
+
+/* 过渡效果 */
+html {
+  transition: background-color 0.3s ease;
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+/* 全局背景色和文字颜色 */
+body {
+  background-color: var(--el-bg-color);
+  color: var(--el-text-color-primary);
+}
+
+/* 图标颜色 */
+.el-icon {
+  color: var(--icon-color) !important;
+}
+
+/* 菜单样式 */
+.el-menu {
+  --el-menu-bg-color: var(--menu-bg-color) !important;
+  --el-menu-text-color: var(--menu-text-color) !important;
+  --el-menu-hover-bg-color: var(--menu-hover-bg) !important;
+  --el-menu-hover-text-color: var(--menu-hover-text) !important;
+  --el-menu-active-color: var(--menu-active-text) !important;
+  background-color: var(--menu-bg-color) !important;
+  border-right-color: var(--el-border-color) !important;
+}
+
+.el-menu--horizontal {
+  border-bottom: 1px solid var(--el-border-color);
+}
+
+.el-menu-item {
+  background-color: var(--menu-bg-color) !important;
+  color: var(--menu-text-color) !important;
+}
+
+.el-menu-item:hover {
+  background-color: var(--menu-hover-bg) !important;
+  color: var(--menu-hover-text) !important;
+}
+
+.el-menu-item.is-active {
+  background-color: var(--menu-active-bg) !important;
+  color: var(--menu-active-text) !important;
+}
+
+.el-sub-menu__title {
+  background-color: var(--menu-bg-color) !important;
+  color: var(--menu-text-color) !important;
+}
+
+.el-sub-menu__title:hover {
+  background-color: var(--menu-hover-bg) !important;
+  color: var(--menu-hover-text) !important;
+}
+
+/* Logo 文字颜色 */
+.logo h1 {
+  color: var(--logo-text-color) !important;
+}
+
+/* 图表样式 */
+.echarts-for-vue {
+  background-color: transparent !important;
+}
+
+/* 图表文字颜色 */
+.echarts-for-vue text {
+  fill: var(--chart-text-color) !important;
+}
+
+/* 图例样式 */
+.echarts-for-vue .legend-item text {
+  fill: var(--chart-legend-color) !important;
+}
